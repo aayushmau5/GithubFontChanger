@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Font Changer",
+  "version": "1.0",
+  "description": "Changes the font of code snippets on GitHub.com.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://github.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
